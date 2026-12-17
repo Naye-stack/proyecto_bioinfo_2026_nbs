@@ -1,0 +1,13 @@
+receptor = BmorOR27.pdbqt
+ligand = Bombykal.pdbqt
+
+center_x = 4.58
+center_y = -2.491
+center_z = 0.851
+
+size_x = 22
+size_y = 22
+size_z = 22
+
+exhaustiveness = 8
+out = docking_bombykal.pdbqt

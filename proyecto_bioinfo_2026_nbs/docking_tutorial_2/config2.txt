@@ -1,0 +1,13 @@
+receptor = Lbot.pdbqt
+ligand = ligand2.pdbqt
+
+center_x = 26.875
+center_y = -8.162
+center_z = -7.627
+
+size_x = 18
+size_y = 18
+size_z = 18
+
+exhaustiveness = 8
+out = docking_out2.pdbqt
